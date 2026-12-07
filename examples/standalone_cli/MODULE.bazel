@@ -25,4 +25,4 @@ register_toolchains("@gleam_toolchains//:all")
 
 register_toolchains("@local_config_erlang//:erlang_toolchain_definition")
 
-bazel_dep(name = "rules_pkg", version = "1.3.0")
+bazel_dep(name = "rules_pkg", version = "1.4.0")
